@@ -31,4 +31,4 @@ Pros
 Cons
 * Steep learning curve, even steeper when using it with NDK (C++)
 * Overkill for a simple 2D board-game
-
+* Elements rendered using OpenGL will not have a UI element ID, which means it may not be possible to test it automagically using Appium (and possibly other UI testing framework - TBC).
