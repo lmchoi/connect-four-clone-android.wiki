@@ -23,6 +23,7 @@ Pros
 
 Cons
 * Slight overkill for a simple 2D board-game
+* If render using OpenGL ES binding, those elements would not have UI element ID (makes automated difficult/impossible).
 
 ### OpenGL ES (graphics library for rendering vector graphics)
 Pros
